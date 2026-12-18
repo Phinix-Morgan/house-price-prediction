@@ -32,7 +32,7 @@ source .venv/bin/activate
 python -m pip install -r requirements.txt
 ```
 
-On Windows PowerShell, activate the environment with `\.venv\Scripts\Activate.ps1` instead of the `source` command.
+On Windows PowerShell, activate the environment with `.\.venv\Scripts\Activate.ps1` instead of the `source` command.
 
 The requirements file lists NumPy, pandas, scikit-learn and Streamlit without version pins. Pickle compatibility is version-dependent; if model loading fails or warns about an inconsistent scikit-learn version, either install versions matching the artifact's training environment or retrain with the installed environment. Do not load pickle files from untrusted sources.
 
